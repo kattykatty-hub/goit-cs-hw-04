@@ -1,0 +1,2 @@
+Parallel computing divides a large problem into smaller tasks that can run simultaneously on multiple processors. 
+It is widely used in scientific simulations, machine learning, and large-scale data analysis.

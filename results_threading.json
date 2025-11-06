@@ -1,0 +1,11 @@
+{
+  "python": [
+    "texts\\multiprocessing.txt"
+  ],
+  "data": [
+    "texts\\data_management.txt",
+    "texts\\data_security.txt",
+    "texts\\multiprocessing.txt"
+  ],
+  "error": []
+}

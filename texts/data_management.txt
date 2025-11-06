@@ -1,0 +1,3 @@
+Data management refers to the process of collecting, organizing, and maintaining data to ensure its accuracy and reliability. 
+It includes governance, integration, and quality control. 
+Modern systems often use cloud storage and automation for efficient data handling.

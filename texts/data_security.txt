@@ -1,0 +1,2 @@
+Data security involves protecting data from unauthorized access, corruption, or theft. 
+Techniques such as encryption, authentication, and access control ensure confidentiality and integrity in modern systems.

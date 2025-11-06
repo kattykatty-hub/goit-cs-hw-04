@@ -1,0 +1,2 @@
+Multiprocessing enables true parallelism by running multiple processes on separate CPU cores. 
+In Python, the multiprocessing module helps achieve faster computation for CPU-intensive tasks such as data analysis or simulations.
